@@ -1,6 +1,6 @@
 # Ovia Inc — Open Source Companies (fork of yc-oss/open-source-companies)
 
-We maintain this fork of [yc-oss/open-source-companies](https://github.com/yc-oss/open-source-companies), a list of open source startups funded by Y Combinator that have publicly launched on the Y Combinator website. The list is generated from the Y Combinator open-source tag feed and presented as a single table — logo, company, batch, a per-company API record, website, source repository, and star count, ordered by stars. Upstream credit: yc-oss and contributors. Licence: none recorded — no LICENSE file is present upstream or in this fork (see the Licence section below).
+We maintain this fork of [yc-oss/open-source-companies](https://github.com/yc-oss/open-source-companies), a list of open source startups funded by Y Combinator that have publicly launched on the Y Combinator website. The list is generated from the Y Combinator open-source tag feed and presented as a single table, logo, company, batch, a per-company API record, website, source repository, and star count, ordered by stars. Upstream credit: yc-oss and contributors. Licence: none recorded, no LICENSE file is present upstream or in this fork (see the Licence section below).
 
 **Our main site:** https://oviainc.github.io/ai-services/
 
@@ -18,23 +18,23 @@ Inclusion follows the upstream FAQ preserved below: a company is funded by Y Com
 
 ## Story
 
-Upstream opened the project under the yc-oss organisation on October 14, 2023, and built the list as a pipeline from the start: the Y Combinator directory already published the underlying company records as structured JSON, so the repository republishes that feed as a readable, star-ordered table and keeps the enrichment data beside it. Daily automated commits upstream — "Update APIs" and "Update README" — are the visible rhythm of that design.
+Upstream opened the project under the yc-oss organisation on October 14, 2023, and built the list as a pipeline from the start: the Y Combinator directory already published the underlying company records as structured JSON, so the repository republishes that feed as a readable, star-ordered table and keeps the enrichment data beside it. Daily automated commits upstream, "Update APIs" and "Update README", are the visible rhythm of that design.
 
-We forked the project on April 5, 2026, at the April 5, 2026 snapshot (tip commit a0f6ca1), into the knowledge and research group of the Oviainc collection. In role, this fork is the company-landscape shelf of that group: where the general reference shelf maps tools and the archive shelf maps the skill ecosystem, this fork maps companies — the commercial landscape of open-source startups around the agent, data, and developer-tooling work the rest of the collection evaluates.
+We forked the project on April 5, 2026, at the April 5, 2026 snapshot (tip commit a0f6ca1), into the knowledge and research group of the Oviainc collection. In role, this fork is the company-landscape shelf of that group: where the general reference shelf maps tools and the archive shelf maps the skill ecosystem, this fork maps companies, the commercial landscape of open-source startups around the agent, data, and developer-tooling work the rest of the collection evaluates.
 
 What we evaluate here is the list as a working input, with its limits kept visible:
 
-- **Coverage and inclusion limits** — the list holds one slice only: Y Combinator-funded, publicly launched, tag-carrying companies. Strong open-source companies outside that frame never appear, so the table reads as a cohort view, not a market census.
-- **Star counts as a signal** — ordering by stars surfaces traction quickly, and the per-company API records and repository counts in `repositories.json` allow a closer read; stars stay a popularity signal, not a quality or fit verdict.
-- **The generation pipeline as a pattern** — a structured JSON feed in, a regenerated human-readable table out, cached enrichment held in a plain JSON file, and a daily automated refresh: a compact example of maintained context that stays current without hand editing.
-- **Overlap with the evaluated tooling** — several listed companies publish the models, data tools, and developer infrastructure assessed elsewhere in the collection, so the table doubles as a quick provenance check on where an evaluated tool sits commercially.
+- **Coverage and inclusion limits**, the list holds one slice only: Y Combinator-funded, publicly launched, tag-carrying companies. Strong open-source companies outside that frame never appear, so the table reads as a cohort view, not a market census.
+- **Star counts as a signal**, ordering by stars surfaces traction quickly, and the per-company API records and repository counts in `repositories.json` allow a closer read; stars stay a popularity signal, not a quality or fit verdict.
+- **The generation pipeline as a pattern**, a structured JSON feed in, a regenerated human-readable table out, cached enrichment held in a plain JSON file, and a daily automated refresh: a compact example of maintained context that stays current without hand editing.
+- **Overlap with the evaluated tooling**, several listed companies publish the models, data tools, and developer infrastructure assessed elsewhere in the collection, so the table doubles as a quick provenance check on where an evaluated tool sits commercially.
 
 Where the project fits our work:
 
-- **AI agents** — a large share of the listed companies build agent and model infrastructure (local model serving, web data for agents, browser automation, and backend platforms all appear in the snapshot), so the table is a fast landscape scan for the agent shelf.
-- **Context engineering** — the repository is a case study in generated context: machine-readable per-company records behind one readable table, with the generated region clearly marked and everything outside the markers preserved across regenerations — this header sits outside the generated region for exactly that reason.
-- **Business intelligence and data** — the list itself is a small market dataset (company, batch, website, repository, stars) suited to landscape and cohort questions, and the feed-plus-cache shape is a reusable pattern for keeping such datasets current.
-- **Virtual production** — a lighter fit: open-source media and tooling companies surface in the list from time to time, and the table is a quick first check when one does.
+- **AI agents**, a large share of the listed companies build agent and model infrastructure (local model serving, web data for agents, browser automation, and backend platforms all appear in the snapshot), so the table is a fast landscape scan for the agent shelf.
+- **Context engineering**, the repository is a case study in generated context: machine-readable per-company records behind one readable table, with the generated region clearly marked and everything outside the markers preserved across regenerations, this header sits outside the generated region for exactly that reason.
+- **Business intelligence and data**, the list itself is a small market dataset (company, batch, website, repository, stars) suited to landscape and cohort questions, and the feed-plus-cache shape is a reusable pattern for keeping such datasets current.
+- **Virtual production**, a lighter fit: open-source media and tooling companies surface in the list from time to time, and the table is a quick first check when one does.
 
 ## Modifications by Ovia Inc
 
@@ -42,19 +42,19 @@ Documentation only. Upstream code and content are unchanged from the fork point,
 
 ## Sync status
 
-Behind upstream, by design of this pass. This fork carries the April 5, 2026 snapshot (tip commit a0f6ca1) plus documentation commits of our own (November 4, 2026, replaced and expanded November 21, 2026), for 607 commits in total at the November 4, 2026 documentation commit. Upstream stands at 850 commits with HEAD ff17fdb (November 21, 2026), so the fork stands ahead by the documentation commits only and behind by 244 commits. Nearly all of the upstream distance is daily automated data refresh — regenerated tables and updated counts — rather than changed code or structure, so a sync here is a data-refresh adoption rather than a code merge; no sync was applied in this pass, and a reviewed sync is recommended for Ja, with this header re-checked after any adoption.
+Behind upstream, by design of this pass. This fork carries the April 5, 2026 snapshot (tip commit a0f6ca1) plus documentation commits of our own (November 4, 2026, replaced and expanded November 21, 2026), for 607 commits in total at the November 4, 2026 documentation commit. Upstream stands at 850 commits with HEAD ff17fdb (November 21, 2026), so the fork stands ahead by the documentation commits only and behind by 244 commits. Nearly all of the upstream distance is daily automated data refresh, regenerated tables and updated counts, rather than changed code or structure, so a sync here is a data-refresh adoption rather than a code merge; no sync was applied in this pass, and a reviewed sync is recommended for Ja, with this header re-checked after any adoption.
 
 ## Related repositories
 
-- [ai-services](https://github.com/Oviainc/ai-services) — our flagship site: AI agents, machine learning in production, and AI products for business
-- [Ovias-Fork-The-book-of-secret-knowledge](https://github.com/Oviainc/Ovias-Fork-The-book-of-secret-knowledge) — the general reference shelf of the knowledge and research group: a curated collection of lists, manuals, cheatsheets, and tools for operators
-- [skills_Ovia_Inc](https://github.com/Oviainc/skills_Ovia_Inc) — the archive shelf of the knowledge and research group: a complete dated record of the ClawHub skill ecosystem
-- [Agent-Reach-ovia-inc](https://github.com/Oviainc/Agent-Reach-ovia-inc) — the outward read layer of the knowledge and research shelf: internet reach across social platforms, search, and code hosts without API fees
-- [artificial-intelligence](https://github.com/Oviainc/artificial-intelligence) — our learning and reference hub, with guides across agents, context engineering, data, and virtual production
+- [ai-services](https://github.com/Oviainc/ai-services), our flagship site: AI agents, machine learning in production, and AI products for business
+- [Ovias-Fork-The-book-of-secret-knowledge](https://github.com/Oviainc/Ovias-Fork-The-book-of-secret-knowledge), the general reference shelf of the knowledge and research group: a curated collection of lists, manuals, cheatsheets, and tools for operators
+- [skills_Ovia_Inc](https://github.com/Oviainc/skills_Ovia_Inc), the archive shelf of the knowledge and research group: a complete dated record of the ClawHub skill ecosystem
+- [Agent-Reach-ovia-inc](https://github.com/Oviainc/Agent-Reach-ovia-inc), the outward read layer of the knowledge and research shelf: internet reach across social platforms, search, and code hosts without API fees
+- [artificial-intelligence](https://github.com/Oviainc/artificial-intelligence), our learning and reference hub, with guides across agents, context engineering, data, and virtual production
 
 ## Working with us
 
-Start from our site: https://oviainc.github.io/ai-services/ — the contact form there is the fastest way to reach us.
+Start from our site: https://oviainc.github.io/ai-services/, the contact form there is the fastest way to reach us.
 
 ## Licence
 
@@ -62,7 +62,7 @@ None recorded. No LICENSE file is present in this fork or upstream, and GitHub r
 
 ---
 
-Ovia Inc — Artificial Intelligence & Context Engineering. Based in Canada, working wherever the work is.
+Ovia Inc, Artificial Intelligence & Context Engineering. Based in Canada, working wherever the work is.
 
 ---
 
